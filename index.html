@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neon SMP — Lifesteal Minecraft</title>
+<meta name="description" content="Neon SMP — a competitive Minecraft Lifesteal server. Fight. Build. Survive.">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <img src="assets/logo.png" alt="Neon SMP">
+      <span>NEON<span class="accent">SMP</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="store.html">Store</a>
+      <a href="keystore.html">Key Store</a>
+      <a href="freerank.html">Free Rank</a>
+      <a href="rules.html">Rules</a>
+      <a href="support.html">Support</a>
+    </div>
+    <div class="nav-cta">
+      <a href="https://discord.gg/tQ53PsYVUg" target="_blank" rel="noopener" class="btn btn-primary btn-primary-desktop">Discord</a>
+      <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<!-- Existing live server status bar -->
+<div id="status-card" class="glass status-card loading tilt">
+  <div class="status-head">
+    <span class="status-title">Server Status</span>
+    <span class="status-pill"><span class="dot"></span><span id="status-pill-text">Checking…</span></span>
+  </div>
+  <div class="status-row"><span>IP Address</span>
+    <span class="status-ip" data-copy="neonsmp.in" data-copy-msg="Copied!">
+      neonsmp.in
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+    </span>
+  </div>
+  <div class="status-row"><span>Players Online</span><span id="status-players">—</span></div>
+  <div class="status-row"><span>Max Players</span><span id="status-max">—</span></div>
+  <div class="status-updated" id="status-updated">Updated just now</div>
+</div>
+
+<main>
+
+<section class="best-hero">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-glow hero-glow-2"></div>
+
+  <div class="hero-content reveal">
+    <div class="hero-kicker"><span></span> MINECRAFT LIFESTEAL SERVER</div>
+
+    <div class="hero-logo-wrap">
+      <div class="logo-halo"></div>
+      <img src="assets/logo.png" alt="Neon SMP logo">
+    </div>
+
+    <h1>NEON <em>SMP</em></h1>
+    <p class="hero-tagline">FIGHT FOR HEARTS. <strong>BUILD YOUR LEGACY.</strong></p>
+    <p class="hero-copy">A clean, competitive Lifesteal experience where every heart matters.</p>
+
+    <div class="hero-buttons">
+      <button class="btn btn-primary hero-play" data-copy="neonsmp.in" data-copy-msg="Server IP copied!">PLAY NOW <span>→</span></button>
+      <a href="https://discord.gg/tQ53PsYVUg" target="_blank" rel="noopener" class="btn btn-outline">JOIN DISCORD</a>
+    </div>
+
+    <div class="hero-server">
+      <span class="live-mini"><i></i> LIVE SERVER</span>
+      <button data-copy="neonsmp.in" data-copy-msg="Server IP copied!">neonsmp.in <span>⧉</span></button>
+    </div>
+  </div>
+
+  <div class="hero-bottom">
+    <div><b>01</b><span>LIFESTEAL</span></div>
+    <div><b>02</b><span>COMPETITIVE PVP</span></div>
+    <div><b>03</b><span>JAVA EDITION</span></div>
+  </div>
+  <a class="hero-scroll" href="#why"><span></span></a>
+</section>
+
+<section class="best-section" id="why">
+  <div class="best-container">
+    <div class="section-intro reveal">
+      <span class="eyebrow">WHY PLAY NEON?</span>
+      <h2>THE GRIND IS <span>WORTH IT.</span></h2>
+      <p>Everything important. Nothing unnecessary.</p>
+    </div>
+
+    <div class="best-features">
+      <article class="best-card reveal">
+        <span class="card-num">01</span>
+        <div class="card-icon">♥</div>
+        <h3>LIFESTEAL</h3>
+        <p>Win fights, steal hearts and protect what you've earned. One bad fight can change everything.</p>
+      </article>
+      <article class="best-card featured reveal">
+        <span class="card-num">02</span>
+        <div class="card-icon">⚔</div>
+        <h3>PURE PVP</h3>
+        <p>Gear up, choose your enemies and climb your way to the top. Skill decides the outcome.</p>
+      </article>
+      <article class="best-card reveal">
+        <span class="card-num">03</span>
+        <div class="card-icon">◆</div>
+        <h3>ACTIVE COMMUNITY</h3>
+        <p>Meet players, find teammates and keep up with announcements through our Discord.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="join-section">
+  <div class="best-container">
+    <div class="join-box reveal">
+      <div class="join-main">
+        <span class="eyebrow">YOUR NEXT SERVER</span>
+        <h2>READY TO <span>PLAY?</span></h2>
+        <p>Copy the IP and enter the world. Your story starts here.</p>
+        <div class="join-ip" data-copy="neonsmp.in" data-copy-msg="Server IP copied!">
+          <span>SERVER IP</span>
+          <strong>neonsmp.in</strong>
+          <b>CLICK TO COPY</b>
+        </div>
+        <div class="join-actions">
+          <button class="btn btn-primary" data-copy="neonsmp.in" data-copy-msg="Server IP copied!">COPY IP</button>
+          <a href="rules.html" class="btn btn-outline">READ RULES</a>
+        </div>
+      </div>
+      <div class="join-steps">
+        <div class="join-step"><b>01</b><div><strong>Copy the IP</strong><span>neonsmp.in</span></div></div>
+        <div class="join-step"><b>02</b><div><strong>Open Minecraft Java</strong><span>Multiplayer → Add Server</span></div></div>
+        <div class="join-step"><b>03</b><div><strong>Enter Neon SMP</strong><span>Build. Fight. Survive.</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="discord-strip">
+  <div class="best-container">
+    <div class="discord-inner reveal">
+      <div>
+        <span class="eyebrow">NEON SMP COMMUNITY</span>
+        <h2>DON'T MISS THE NEXT <span>FIGHT.</span></h2>
+        <p>Announcements, events, support and players are waiting in Discord.</p>
+      </div>
+      <a href="https://discord.gg/tQ53PsYVUg" target="_blank" rel="noopener" class="btn btn-primary">JOIN DISCORD →</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand"><img src="assets/logo.png" alt="Neon SMP logo"><div><h4>NEON SMP</h4><p>Best Lifesteal Server</p></div></div>
+      <div class="footer-col"><h5>Navigate</h5><a href="index.html">Home</a><a href="store.html">Store</a><a href="keystore.html">Key Store</a><a href="freerank.html">Free Rank</a><a href="rules.html">Rules</a><a href="support.html">Support</a></div>
+      <div class="footer-col"><h5>Connect</h5><a href="https://discord.gg/tQ53PsYVUg" target="_blank" rel="noopener">Discord</a><p data-copy="neonsmp.in" data-copy-msg="IP copied!" style="cursor:pointer;">Server IP: neonsmp.in</p></div>
+      <div class="footer-col"><h5>Credit</h5><p>Discord — rabbit_18w</p></div>
+    </div>
+    <div class="footer-bottom"><span>&copy; 2026 Neon SMP. All rights reserved.</span><span>Not affiliated with Mojang or Microsoft.</span></div>
+    <p class="legal-note">Neon SMP is not affiliated with, endorsed by or associated with Minecraft, Mojang Studios or Microsoft. Ranks, perks and purchased benefits are privileges, not rights. Abusing purchased perks to disrupt the server or other players may result in their removal without refund.</p>
+  </div>
+</footer>
+
+<canvas id="particle-field"></canvas>
+<script src="script.js" defer></script>
+</body>
+</html>
